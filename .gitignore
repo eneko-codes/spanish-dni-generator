@@ -1,0 +1,6 @@
+# Generator output: up to 1.3 GB, never committed.
+all-dni-numbers.txt
+all-nie-numbers.txt
+
+__pycache__/
+.DS_Store
